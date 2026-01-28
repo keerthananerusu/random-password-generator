@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Full page background */
+body {
+    background-color: #002339;   /* dark blue */
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 120px;
+}
+
+/* Main container */
+.container {
+    width: 400px;
+}
+
+/* Heading */
+.container h1 {
+    font-size: 40px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+/* Green text */
+.container h1 span {
+    color: #00b894;
+}
+
+/* Underline effect */
+.container h1::after {
+    content: "";
+    display: block;
+    width: 260px;
+    height: 4px;
+    background-color: #00b894;
+    margin-top: 10px;
+}
+
+/* Password display box */
+.display {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+/* Input field */
+.display input {
+    border: none;
+    outline: none;
+    font-size: 18px;
+    width: 100%;
+}
+
+/* Copy icon */
+.display img {
+    width: 25px;
+    cursor: pointer;
+}
+
+.container button img{
+    width: 28px;
+    margin-right: 10px;
+}
+.container button{
+    border: 0;
+    outline: 0;
+    background: #019f55;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 26px;
+    border-radius: 5px;
+    cursor: pointer;
+}
